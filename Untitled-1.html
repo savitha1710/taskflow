@@ -1,0 +1,152 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations Demo</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Bouncing Ball Animation */
+        .ball {
+            width: 50px;
+            height: 50px;
+            background-color: crimson;
+            border-radius: 50%;
+            position: relative;
+            animation: bounce 2s 3s 3 reverse ease-in-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-100px); }
+        }
+
+        /* Button Animation */
+        .animated-button {
+            margin-top: 30px;
+            padding: 10px 20px;
+            font-size: 18px;
+            color: white;
+            background: royalblue;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease-in-out;
+        }
+
+        .animated-button:hover {
+            background: darkorange;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="ball"></div>
+    <button class="animated-button">Hover Me</button>
+
+</body>
+</html> -->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout Example</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+	    height:100vh;
+            background-color: #f4f4f4;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns:repeat(4, 80px);
+	    grid-template-rows:minmax(100px, auto) repeat(4, 80px);
+            gap: 5px;
+            background: #222;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        .display
+	{
+	    grid-column: span 4;
+            background: #ffffff;
+            color: #fff;
+            text-align: right;
+            padding: 10px;
+            font-size: 2em;
+            border-radius: 3px;
+
+	}
+	.display input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 2em;
+            text-align: right;
+            outline: none;
+        }
+	.grid-item {
+            background-color: green;
+            color: white;
+	    text-align: center;
+            padding: 20px;
+            font-size: 1.2em;
+            border-radius: 5px;
+        }
+	
+       
+	/* Responsive layout */
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+   <h2 style="text-align: center;"> Calculator</h2> 
+   <br/>
+    <div class="grid-container">
+	<div class="display"><input type="text" id="display" value="0" readonly/></div>
+        <button class="grid-item">  1 </button>
+	<button class="grid-item ">  2 </button>
+	<button class="grid-item">  3 </button>
+	<button class="grid-item">  + </button>
+	<button class="grid-item">  4 </button>
+	<button class="grid-item">  5 </button>
+	<button class="grid-item">  6 </button>
+	<button class="grid-item">  - </button>
+	<button class="grid-item">  7 </button>
+	<button class="grid-item">  8 </button>
+	<button class="grid-item">  9 </button>
+	<button class="grid-item">  * </button>
+	<button class="grid-item">  0 </button>
+	<button class="grid-item">  / </button>
+	<button class="grid-item">  % </button>
+	<button class="grid-item">  = </button>
+    </div>
+
+  
+</body>
+</html>

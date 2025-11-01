@@ -1,0 +1,19 @@
+/* RegisteredUsers.css */
+.registered-users-container {
+  padding: 20px;
+  background-color: #f2f6fc;
+}
+
+.registered-users-container h2 {
+  color: #333;
+}
+
+.registered-users-container ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.registered-users-container li {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
